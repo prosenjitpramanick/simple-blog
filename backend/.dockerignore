@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.env
+*.log
+*.sqlite3
+.git
+.gitignore
+README.md
+Dockerfile
+docker-compose.yml
+*.md

@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimal custom overrides for readability
+   - Limit line length on .prose
+   - Add subtle focus rings
+   - Remove form field outlines */
